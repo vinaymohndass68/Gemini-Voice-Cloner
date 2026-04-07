@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Voice Cloner",
+  "description": "Record your voice, enter text, and hear it played back in your own voice using Gemini's multimodal capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
